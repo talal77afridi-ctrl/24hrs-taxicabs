@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background circle -->
+  <rect width="64" height="64" rx="12" fill="#3B82F6"/>
+  <!-- Taxi car icon (simplified) -->
+  <!-- Car body -->
+  <rect x="8" y="34" width="48" height="16" rx="4" fill="#fff"/>
+  <!-- Car roof -->
+  <path d="M18 34 L22 22 L42 22 L46 34 Z" fill="#fff"/>
+  <!-- Windows -->
+  <path d="M21 34 L24 25 L32 25 L32 34 Z" fill="#3B82F6"/>
+  <path d="M32 34 L32 25 L40 25 L43 34 Z" fill="#3B82F6"/>
+  <!-- Wheels -->
+  <circle cx="18" cy="50" r="6" fill="#1D4ED8"/>
+  <circle cx="18" cy="50" r="3" fill="#fff"/>
+  <circle cx="46" cy="50" r="6" fill="#1D4ED8"/>
+  <circle cx="46" cy="50" r="3" fill="#fff"/>
+  <!-- Taxi sign on roof -->
+  <rect x="26" y="18" width="12" height="5" rx="2" fill="#FCD34D"/>
+</svg>
